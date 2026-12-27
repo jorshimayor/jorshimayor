@@ -13,7 +13,7 @@ identity resolution across chains.
 
 At OnchainSuite I own architecture, infrastructure, security, and documentation.
 The platform indexes wallet activity across 18 chains and has processed over
-100,000 emails. Before that I shipped a stablecoin and the SuperFan SBT contracts
+100,000 emails. Before that, I shipped a stablecoin and the SuperFan SBT contracts
 on Solana at Strade Base, serving 15 artists and more than 8,000 users.
 
 ### Backend and Full-Stack
