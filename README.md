@@ -39,7 +39,7 @@ entire reason they worked.
 
 ## Selected Work
 
-Six repositories, pinned below, each chosen because it shows something a CV cannot.
+Six repositories, each chosen because it shows something a CV cannot.
 
 | Repository | What it shows |
 |---|---|
