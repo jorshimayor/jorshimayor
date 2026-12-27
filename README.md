@@ -3,8 +3,6 @@
 Software and blockchain engineer, and a technical writer. I build systems and then
 document them, which is the whole reason the documentation turns out to be correct.
 
-Based in Abuja, Nigeria. Known online as `jorshimayor`.
-
 ---
 
 ### Blockchain Engineering
