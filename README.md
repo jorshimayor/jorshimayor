@@ -53,7 +53,7 @@ Six repositories, each chosen because it shows something a CV cannot.
 ## Writing
 
 Articles and guides live at [jorshimayor.hashnode.dev](https://jorshimayor.hashnode.dev)
-and on [my site](https://jorshimayor.is-a.dev/work). Recent subjects: over-seizure
+and on [my site](https://jorshimayor.com/work). Recent subjects: over-seizure
 bugs in liquidation mechanisms, the blockchain trilemma, Solidity error handling,
 and the Kaia transaction lifecycle.
 
@@ -69,7 +69,7 @@ prevent.
 
 ## Elsewhere
 
-[Website](https://jorshimayor.is-a.dev) ·
+[Website](https://jorshimayor.com) ·
 [LinkedIn](https://linkedin.com/in/jorshimayor) ·
 [Hashnode](https://jorshimayor.hashnode.dev) ·
 [Substack](https://jorshimayor.substack.com) ·
