@@ -1,7 +1,9 @@
 # Joshua Obafemi
 
-Software and Blockchain Engineer, and a Technical Writer. I build systems and then
+Software and blockchain engineer, and a technical writer. I build systems and then
 document them, which is the whole reason the documentation turns out to be correct.
+
+Based in Abuja, Nigeria. Known online as `jorshimayor`.
 
 ---
 
@@ -13,7 +15,7 @@ identity resolution across chains.
 
 At OnchainSuite I own architecture, infrastructure, security, and documentation.
 The platform indexes wallet activity across 18 chains and has processed over
-100,000 emails. Before that, I shipped a stablecoin and the SuperFan SBT contracts
+100,000 emails. Before that I shipped a stablecoin and the SuperFan SBT contracts
 on Solana at Strade Base, serving 15 artists and more than 8,000 users.
 
 ### Backend and Full-Stack
@@ -46,7 +48,7 @@ Six repositories, each chosen because it shows something a CV cannot.
 | [`Web3-Hack-Analysis`](https://github.com/jorshimayor/Web3-Hack-Analysis) | Real exploits reproduced in Foundry across EVM and non-EVM chains. |
 | [`writing-studio`](https://github.com/jorshimayor/writing-studio) | The system I use to take a topic through to a published, researched article. |
 | [`how-not-to-write`](https://github.com/jorshimayor/how-not-to-write) | A guardrail that strips AI cadence, em dashes, and padding out of prose. |
-| [`solidity-memory-playground`](https://github.com/jorshimayor/solidity-memory-playground) | Solidity memory and storage layout, demonstrated rather than described. |
+| [`Goldgard`](https://github.com/jorshimayor/Goldgard) | A Uniswap v4 hook protecting LST yield: dynamic fees off a Chainlink reference, a circuit breaker, and cross-chain early warning. Backtested against historical mainnet swap data. |
 
 ## Writing
 
