@@ -37,15 +37,13 @@ entire reason they worked.
 
 ## Selected Work
 
-Six repositories, each chosen because it shows something a CV cannot.
+Four repositories, each chosen because it shows something a CV cannot.
 
 | Repository | What it shows |
 |---|---|
+| [`fieldtilt`](https://github.com/jorshimayor/fieldtilt) | Live match data through to grounded LLM posts and xG infographics, with an approval queue so nothing publishes unread. Two swappable data providers. |
+| [`openclaw-monster-agent`](https://github.com/jorshimayor/openclaw-monster-agent) | Eight agents, an eleven-step pipeline, a provider-fallback router, and five MCP integrations on the official SDK. |
 | [`AI-Engineering-Flow_Research`](https://github.com/jorshimayor/AI-Engineering-Flow_Research) | Applied AI experiments with the raw results left in, including the ones that failed. |
-| [`openclaw-monster-agent`](https://github.com/jorshimayor/openclaw-monster-agent) | Eight agents, an eleven-step pipeline, a provider-fallback router, and 561 passing tests. |
-| [`Web3-Hack-Analysis`](https://github.com/jorshimayor/Web3-Hack-Analysis) | Real exploits reproduced in Foundry across EVM and non-EVM chains. |
-| [`writing-studio`](https://github.com/jorshimayor/writing-studio) | The system I use to take a topic through to a published, researched article. |
-| [`how-not-to-write`](https://github.com/jorshimayor/how-not-to-write) | A guardrail that strips AI cadence, em dashes, and padding out of prose. |
 | [`Goldgard`](https://github.com/jorshimayor/Goldgard) | A Uniswap v4 hook protecting LST yield: dynamic fees off a Chainlink reference, a circuit breaker, and cross-chain early warning. Backtested against historical mainnet swap data. |
 
 ## Writing
@@ -77,5 +75,5 @@ prevent.
 ---
 
 <sub>A note on this account: the forked repositories here are books, course notes,
-and reference lists I read from, not projects I maintain. The pinned six and the
+and reference lists I read from, not projects I maintain. The pinned four and the
 repositories under my own name are the work.</sub>
